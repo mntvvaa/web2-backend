@@ -25,8 +25,7 @@ I also created three main files: `server.js`, `index.html`, and `style.css`.
 
 **Screenshot: Project Structure**
 
-
-<img width="308" height="362" alt="Снимок экрана — 2026-12-13 в 20 42 18" src="https://github.com/user-attachments/assets/bd9c4273-509a-4ef6-aa81-00c82ee0480c" />
+<img width="252" height="271" alt="Снимок экрана — 2026-12-13 в 21 18 46" src="https://github.com/user-attachments/assets/c5aab4d8-092b-4043-bc0b-9bad50759119" />
 
 **Screenshot: Project Setup**
 
@@ -54,7 +53,7 @@ When the user clicks the Calculate BMI button, the form sends the information to
 
 **Screenshot: Main Page**
 
-<img width="1457" height="812" alt="Снимок экрана — 2026-12-13 в 19 17 26" src="https://github.com/user-attachments/assets/7bbc3504-f64c-4974-a924-d8498851efa8" />
+<img width="703" height="731" alt="Снимок экрана — 2026-12-13 в 21 21 57" src="https://github.com/user-attachments/assets/e181d32d-aed9-45c4-9e7e-0a57c353694d" />
 
 
 ## 5. BMI Calculation
